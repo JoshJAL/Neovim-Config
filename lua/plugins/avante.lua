@@ -53,6 +53,7 @@ end
 return {
   {
     "yetone/avante.nvim",
+    build = ":AvanteBuild",
     dependencies = {
       { "ColinKennedy/mega.cmdparse", dependencies = { "ColinKennedy/mega.logging" } },
     },
